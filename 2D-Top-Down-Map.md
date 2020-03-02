@@ -1,4 +1,4 @@
-![Top Floor Layout](https://drive.google.com/file/d/1ckvBq7twtWUgnrhRKvjl3eYtP4auRmku/view?usp=sharing)
-![Middle Floor Layout](https://drive.google.com/file/d/12EBaTKk2qoDTpvh4hmNz8XT9mTvm8vZF/view?usp=sharing)
-![Bottom Floor Layout](https://drive.google.com/file/d/1hqC0KvzEP8hIsAYTRRq-MKjeu97SM3q1/view?usp=sharing)
+![Top Floor Layout](https://user-images.githubusercontent.com/36770934/75645804-f8b20280-5c0c-11ea-945b-24fc42418b19.png)
+![Middle Floor Layout](https://user-images.githubusercontent.com/36770934/75645795-ef289a80-5c0c-11ea-91f3-603b5b2fd14c.png)
+![Bottom Floor Layout](https://user-images.githubusercontent.com/36770934/75645756-cc968180-5c0c-11ea-89c8-d4c9aff1b596.png)
 
