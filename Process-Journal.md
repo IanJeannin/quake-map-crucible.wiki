@@ -12,3 +12,8 @@ Going into the design process, I want to clarify my thoughts, to serve as a remi
 * Scaled with 4 Players in mind
 
 The (*current*) name of this map is Spire, with combat taking place in a vertical arena building. My early concept for this map is a three-layer design, with the middle layer being the largest and most open. The top layer will likely be the smallest, and the bottom layer somewhere in between. Due to the symmetrical nature of the map, and the open area in the center, navigation should be simple and easy to understand. Placement of the passageways between areas is going to be important, to make sure that there is always a flanking route that can be taken. Placement of the strongest weapons should be fairly simple, with the center of middle layer and top layer specifically in mind. Placement of health and armor will be more complicated, as they need to be easier to access, but not out of the way. 
+## 3/1/2020 Creating a Top-Down Map
+Due to the vertical nature of the map, I have put each floor on it's own image. I tried to follow my thought process from the previous journal entry, though consumable placement and middle floor layout is especially subject to change depending on testing. 
+<img src="https://user-images.githubusercontent.com/36770934/75645804-f8b20280-5c0c-11ea-945b-24fc42418b19.png" width="500">
+<img src="https://user-images.githubusercontent.com/36770934/75645795-ef289a80-5c0c-11ea-91f3-603b5b2fd14c.png" width="500">
+<img src="https://user-images.githubusercontent.com/36770934/75645756-cc968180-5c0c-11ea-89c8-d4c9aff1b596.png" width="500">
