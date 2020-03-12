@@ -17,3 +17,8 @@ Due to the vertical nature of the map, I have put each floor on it's own image. 
 <img src="https://user-images.githubusercontent.com/36770934/75645804-f8b20280-5c0c-11ea-945b-24fc42418b19.png" width="500">
 <img src="https://user-images.githubusercontent.com/36770934/75645795-ef289a80-5c0c-11ea-91f3-603b5b2fd14c.png" width="500">
 <img src="https://user-images.githubusercontent.com/36770934/75645756-cc968180-5c0c-11ea-89c8-d4c9aff1b596.png" width="500">
+
+## 3/11/2020 A Slight Path Change
+In the previous update, I showed the planned layout of the map. Whilst greyboxing, I made a slight change to the outer ramp leading between the bottom and middle floors. Rather than having the bottom floor entrance be at the far corner, I've moved it to the middle. This makes it more symmetrical with the upper ramp, as well as shortens the time the player takes transitioning between floors. 
+
+<img src="https://user-images.githubusercontent.com/36770934/76477573-c6a25c80-63d3-11ea-9453-98651a941d34.png" width="500">
