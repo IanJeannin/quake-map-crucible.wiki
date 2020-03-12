@@ -22,3 +22,12 @@ Due to the vertical nature of the map, I have put each floor on it's own image. 
 In the previous update, I showed the planned layout of the map. Whilst greyboxing, I made a slight change to the outer ramp leading between the bottom and middle floors. Rather than having the bottom floor entrance be at the far corner, I've moved it to the middle. This makes it more symmetrical with the upper ramp, as well as shortens the time the player takes transitioning between floors. 
 
 <img src="https://user-images.githubusercontent.com/36770934/76477573-c6a25c80-63d3-11ea-9453-98651a941d34.png" width="500">
+
+## 3/12/2020 The Greybox and Design Changes
+For this update, I've created a short video showcasing the current greyboxed level. You can watch it here: 
+
+https://www.youtube.com/watch?v=7FG1hQxhpQc&feature=youtu.be
+
+I have made some changes from the original planned design, most notably for the bottom floor. I found while created the level that not only were the diagonal pathways hard to accurately create, but they also made the area more constrained, wasting a large amount of space. Instead, I created more cover in the central area, which is accessible from the corners of the outer hallway. 
+I also added some additional cover to the outer area, as I found it to be rather bland otherwise. I also reduced the amount of cover on the top floor, as full cover on the outer walkways would have allowed camping, as the player could only be shot at from the outer walkways.
+Lastly, where I initially intended to use platforms to create one way lifts between the floors, I could not figure out a way to make a lift only go downward. As such, I have changed them to "trains" that continually move between the floors. 
