@@ -31,3 +31,15 @@ https://www.youtube.com/watch?v=7FG1hQxhpQc&feature=youtu.be
 I have made some changes from the original planned design, most notably for the bottom floor. I found while created the level that not only were the diagonal pathways hard to accurately create, but they also made the area more constrained, wasting a large amount of space. Instead, I created more cover in the central area, which is accessible from the corners of the outer hallway. 
 I also added some additional cover to the outer area, as I found it to be rather bland otherwise. I also reduced the amount of cover on the top floor, as full cover on the outer walkways would have allowed camping, as the player could only be shot at from the outer walkways.
 Lastly, where I initially intended to use platforms to create one way lifts between the floors, I could not figure out a way to make a lift only go downward. As such, I have changed them to "trains" that continually move between the floors. 
+
+## 3/16/2020 Playtest Feedback and Analysis
+After performing a playtest with a small group of people, I asked players to fill out a Microsoft Form. The questions on this form included such things as: What area felt the most fun/strategic to you? How difficult was it to learn the map layout? How satisfying was the array of weapons and pickups on the map? 
+
+The feedback I received was extremely informational, with the overall conclusion being that the map was simply too large for a group of four people. To solve this problem, parts of the map will have to be removed or reworked, and so I created a diagram showing which areas players found most fun or found themselves in the most. 
+
+Green is the area players found the most fun, red is the most boring/pointless, and yellow is in between. 
+<img src="https://user-images.githubusercontent.com/36770934/76800133-5b78d180-67a9-11ea-9435-6d859f8a125d.png" width="500">
+
+It can be clearly seen that the bottom floor was largely ignored, though players did express their interest in the pool/tunnel of water. Moving forward, my plan is to remove the bottom floor completely. The water underneath shall be moved to right underneath the middle area. I also plan on expanding the middle floor slightly, in order to allow for more freedom of movement as well as prevent the map from being too small. Most of the outer area will likely be merged with the inner, to make the teleporters slightly more useful. 
+
+Lastly, looking at item drops the grenade launcher proved to be extremely powerful on this map, likely due to the close quarters of the middle floor and it's spawn position on the top floor allowing players to rain down grenades largely uncontested. To fix this, I will be moving the Thunderbolt to the top floor. It's shorter range will prevent players from being completely safe while using it. Either the Super Nailgun or Double-Barreled Shotgun will replace the Thunderbolts position. The grenade launcher will (tentatively) be moved to underneath the middle floor in the water floor, where it is less immediately useful. If it still proves too powerful in the expanded middle area, then I will remove it entirely. 
