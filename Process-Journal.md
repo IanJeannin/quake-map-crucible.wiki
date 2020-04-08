@@ -46,3 +46,15 @@ Lastly, looking at item drops the grenade launcher proved to be extremely powerf
 
 ## 3/23/2020 Changing the Map Name
 After reworking the map according to playtest data, it no longer feels correct to call this map **_Spire_**. While the map retains some amount of verticality, I believe the map name should correlate better with the theme I had in mind, that of being a gladiatorial arena that combatants are thrown into. As such, henceforth the map shall be known as **_Crucible_**.
+
+## 4/8/2020 Texturing and Theme
+While texturing this map, I struggled with finding exactly what textures I wanted to use in order to match the theme I had going. (Gladiatorial Arena) My first thought was to use metal textures, but because I wanted both sides to be clearly defined, I would need to find two batches of textures, each side including floor, wall, and cover textures. I found it rather hard to match up all these textures in a way that looked fluid. I don't think it necessarily looked bad, but the contrast was just a bit too much for my tastes. 
+<img src="https://user-images.githubusercontent.com/36770934/78812425-68987300-7999-11ea-9c60-88143114a6a0.png" width="500">
+
+ My next thought was to have both sides show a different theme, as if this were an arena transcending time. One side would be medieval with stone, the other metal. However, I found that this looked even more outlandish, and mixing the two together just didn't look right.
+<img src="https://user-images.githubusercontent.com/36770934/78812427-69c9a000-7999-11ea-953e-c3219d76ca66.png" width="500">
+
+However, I found that the stone textures matched the layout of the map rather well, and so I decided to texture the entire map in stone instead. While this would have caused the same issue as using all metal, with troubling differentiating the two sides, there are handy window textures that feature different colors, which I used alongside colored lighting to showcase the two sides. These window textures could only really be used with the stone textures without looking silly. 
+<img src="https://user-images.githubusercontent.com/36770934/78812433-6b936380-7999-11ea-9e23-6c0b08283fda.png" width="500">
+
+The texturing isn't finished, as there are still details to add and fix, but this is a good showing of what the map might look like moving forward. 
