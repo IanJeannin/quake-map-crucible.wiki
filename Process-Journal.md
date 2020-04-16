@@ -58,3 +58,20 @@ However, I found that the stone textures matched the layout of the map rather we
 <img src="https://user-images.githubusercontent.com/36770934/78812433-6b936380-7999-11ea-9e23-6c0b08283fda.png" width="500">
 
 The texturing isn't finished, as there are still details to add and fix, but this is a good showing of what the map might look like moving forward. 
+
+## 4/16/2020 The Final Steps
+With map production coming to a close, I've directed my efforts towards making the map look nice and polished. This means aligning textures, adding trim, making geometry look a little more interesting, and adding details to make the map feel like it has a story to it. 
+
+First, I've added some wooden supports to the upper walkways, just to ensure that the architecture makes a little more sense. 
+
+<img src="https://user-images.githubusercontent.com/36770934/79488546-e1c24680-7fe7-11ea-9ec5-c800e3402a3a.png" width="500">
+
+Next, I've added an inaccessible area at the ends of the map, showing that the map takes place in an ancient building buried beneath the earth. This new area has different metallic textures placed upon it, showing that this is a newer addition, as an interested party is excavating the building in order to uncover the secrets behind the runes... 
+
+<img src="https://user-images.githubusercontent.com/36770934/79488552-e38c0a00-7fe7-11ea-9d51-27a6da62b54c.png" width="500">
+
+Finally, I've added trim all around the map where textures meet, to make everything look nice and neat. It also makes the map look more interesting. 
+
+<img src="https://user-images.githubusercontent.com/36770934/79488556-e555cd80-7fe7-11ea-80c5-d507e619c94b.png" width="500">
+
+With all these changes, the map is complete! You can find the release here in this repository, and try the map out for yourself!
